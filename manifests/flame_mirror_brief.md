@@ -1,5 +1,5 @@
 # Flame & Mirror — Ops Brief
-_UTC generated: 2026-12-07T20:41:11.487483_
+_UTC generated: 2026-12-07T22:39:05.948240_
 
 ## Totals
 - Flame:  193
